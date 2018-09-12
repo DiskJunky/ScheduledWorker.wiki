@@ -9,3 +9,8 @@ The point is to get up and running and writing your business logic as quickly as
 What this is *not* intended for (at least for the foreseeable future), is to cover more complex schedule logic such as multi-threaded tasks, particular rule-based scheduling (Easter, end-of-month, etc.) or very fine grained/very fast scheduling, e.g. many times a second.
 
 We strongly recommend the well established [Quartz](http://www.quartz-scheduler.org/) library for those needs.
+
+## Caveats
+This library is still being build and is *not* currently production ready! Indeed, while functional to a point, there are some pending refactors that will break backward compatibility future versions. There are areas that need abstracting out (the config loading logic), and portions could use a redesign to be truely following SOLID principles.
+
+You've been warned.
